@@ -2,14 +2,14 @@
 import PackageDescription
 
 let package = Package(
-	name: "plain-english",
+	name: "pe",
 	platforms: [
 		.macOS(.v26)
 	],
 	products: [
-		.executable(name: "plain-english", targets: ["plain-english"])
+		.executable(name: "pe", targets: ["pe"])
 	],
 	targets: [
-		.executableTarget(name: "plain-english")
+		.executableTarget(name: "pe")
 	]
 )
